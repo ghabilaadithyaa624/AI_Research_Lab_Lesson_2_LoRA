@@ -1,0 +1,5 @@
+numpy>=1.26
+transformers>=4.50,<6
+peft>=0.15,<1
+accelerate>=1.2
+safetensors>=0.5

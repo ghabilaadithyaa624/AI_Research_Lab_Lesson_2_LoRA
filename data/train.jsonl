@@ -1,0 +1,24 @@
+{"instruction":"What is causal self-attention?","response":"Causal self-attention lets each token attend to itself and earlier tokens, but not future tokens."}
+{"instruction":"Why split training and validation data?","response":"Training data updates model weights; held-out validation data estimates how well the model generalizes to unseen examples."}
+{"instruction":"What does overfitting mean?","response":"Overfitting occurs when a model improves on training data but becomes worse at predicting unseen validation data."}
+{"instruction":"Explain a language-model token.","response":"A token is a unit of text represented by an integer ID, such as a word, word fragment, or character."}
+{"instruction":"What is a transformer layer?","response":"A transformer layer combines attention, feed-forward transformations, normalization, and residual connections."}
+{"instruction":"What is LoRA?","response":"LoRA trains small low-rank matrices while keeping the pretrained model weights frozen."}
+{"instruction":"What is QLoRA?","response":"QLoRA combines low-rank adapter training with a quantized frozen base model to reduce memory requirements."}
+{"instruction":"What does loss measure in language modeling?","response":"Language-model loss measures how much probability the model assigns to correct next tokens."}
+{"instruction":"What is gradient descent?","response":"Gradient descent adjusts trainable parameters in directions that reduce an objective function."}
+{"instruction":"What does the learning rate control?","response":"The learning rate controls the size of each parameter update during training."}
+{"instruction":"Why use gradient accumulation?","response":"Gradient accumulation combines gradients across small microbatches before updating weights, simulating a larger effective batch."}
+{"instruction":"What is a checkpoint?","response":"A checkpoint stores model parameters and often training state so training or inference can resume later."}
+{"instruction":"What is inference?","response":"Inference is running a trained model to produce predictions without updating its weights."}
+{"instruction":"What is quantization?","response":"Quantization stores or computes model values at reduced numerical precision to save memory and sometimes improve speed."}
+{"instruction":"What is an embedding?","response":"An embedding is a learned numeric vector representing a token, sentence, or other object."}
+{"instruction":"What does a tokenizer do?","response":"A tokenizer converts text to token IDs and can decode token IDs back to text."}
+{"instruction":"Why use an evaluation set?","response":"A held-out evaluation set measures performance on examples not used to optimize model parameters."}
+{"instruction":"What is data leakage?","response":"Data leakage occurs when information from evaluation examples influences training or model selection, making results misleading."}
+{"instruction":"What is a model adapter?","response":"A model adapter is a small set of trainable parameters added to or used with a larger pretrained model."}
+{"instruction":"What is catastrophic forgetting?","response":"Catastrophic forgetting is a decline in previously learned capabilities when a model is trained on new data."}
+{"instruction":"What is GPU VRAM?","response":"VRAM is memory on a graphics processor used to hold model weights, activations, and temporary computation data."}
+{"instruction":"What does temperature do in text generation?","response":"Temperature rescales token logits before sampling; lower values favor more probable tokens, while higher values add randomness."}
+{"instruction":"What is an optimizer?","response":"An optimizer applies parameter updates using gradients, often maintaining statistics such as momentum or running averages."}
+{"instruction":"Why inspect validation loss during fine-tuning?","response":"Validation loss can reveal when training stops generalizing and begins to fit training-specific patterns."}

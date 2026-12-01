@@ -1,0 +1,6 @@
+{"instruction":"Why might a small dataset cause poor generalization?","response":"A small dataset gives limited coverage of possible inputs, so a model may memorize patterns rather than generalize."}
+{"instruction":"What happens when validation loss rises while training loss falls?","response":"This is a common sign of overfitting: the model fits the training examples while getting worse on held-out examples."}
+{"instruction":"Why keep a pretrained backbone frozen with LoRA?","response":"Freezing the pretrained backbone reduces trainable parameter count and optimizer memory while preserving most pretrained weights."}
+{"instruction":"How can I compare a baseline model with its adapter?","response":"Evaluate both models on the same held-out inputs and compare objective metrics, output quality, memory use, and latency."}
+{"instruction":"Why avoid putting identity documents in a public fine-tuning dataset?","response":"Identity documents contain sensitive personal data that may be exposed, retained, or memorized by models and services."}
+{"instruction":"What is gradient clipping?","response":"Gradient clipping limits gradient magnitude to reduce destabilizing updates during optimization."}
